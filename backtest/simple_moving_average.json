@@ -1,0 +1,15 @@
+{
+  "name": "simple_moving_average",
+  "type": "CTA",
+  "version": "1.0",
+  "enabled": true,
+  "parameters": {
+    "symbol": "rb2405",
+    "fast_period": 5,
+    "slow_period": 20,
+    "max_volume": 10,
+    "stop_loss": 0.05,
+    "take_profit": 0.10
+  },
+  "description": "简单双均线策略"
+}

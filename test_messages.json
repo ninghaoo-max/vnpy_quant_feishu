@@ -1,0 +1,30 @@
+{
+  "trade_signals": [
+    {
+      "type": "trade_signal",
+      "symbol": "rb2405",
+      "direction": "long",
+      "volume": 10,
+      "price": 4050.5,
+      "strategy": "simple_moving_average"
+    },
+    {
+      "type": "trade_signal",
+      "symbol": "ic2406",
+      "direction": "short",
+      "volume": 5,
+      "price": 6800.0,
+      "strategy": "simple_moving_average"
+    }
+  ],
+  "query_requests": [
+    {
+      "type": "query_portfolio",
+      "description": "查询当前持仓"
+    },
+    {
+      "type": "get_positions",
+      "symbol": "rb2405"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "webhook_url": "",
+  "api_token": "",
+  "enabled": true,
+  "vnpy_server": {
+    "connect_url": "http://127.0.0.1:8888",
+    "broker_id": "U8"
+  },
+  "risk_manager": {
+    "max_position": 100,
+    "stop_loss": 0.05,
+    "take_profit": 0.10
+  }
+}
